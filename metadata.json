@@ -1,0 +1,6 @@
+{
+  "name": "MarketScope AI",
+  "description": "Intelligent Stock Price Forecasting & Financial Analytics Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
